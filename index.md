@@ -327,7 +327,8 @@ title: Puppy Linux Home
         <p>
           Read the <a href="history.html">history</a>, browse the
           <a href="screenshots.html">screenshots</a>, or visit the
-          <a href="https://forum.puppylinux.com">forum</a>.
+          <a href="https://forum.puppylinux.com">forum</a>. For an in-depth
+          explanation read <a href="https://forum.puppylinux.com/viewtopic.php?t=5818">How Puppy Linux Works</a>.
         </p>
         <p>
           The main tool used by the <a href="team.html">Puppy Team</a> to build new variants of Puppy Linux is <a href="woof-ce.html">Woof-CE</a>.
